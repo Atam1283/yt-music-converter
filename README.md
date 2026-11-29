@@ -23,10 +23,12 @@ A lightweight, self-hosted web interface built with Python that extracts tracks 
 
 ### 🚀 Installation & Usage
 
-1. **Clone the repository:**
+1. **Clone the repository and enter the project folder:**
+   *(Alternatively, click **Code > Download ZIP** at the top of this page and extract it.)*
    ```bash
    git clone [https://github.com/Atam1283/yt-music-converter.git](https://github.com/Atam1283/yt-music-converter.git)
    cd yt-music-converter
+   cd "müzik listesi kopyala"
    ```
 
 2. **Install Python dependencies:**
@@ -34,13 +36,13 @@ A lightweight, self-hosted web interface built with Python that extracts tracks 
    pip install yt-dlp ytmusicapi
    ```
 
-3. **Install FFmpeg:**
-   * **Windows (via winget):**
+3. **Install FFmpeg (choose the command for your OS):**
+   * **Windows (Command Prompt / PowerShell):**
      ```cmd
      winget install Gyan.FFmpeg
      ```
-     *(Alternatively, place `ffmpeg.exe` and `ffprobe.exe` directly in the same folder as the `.py` script.)*
-   * **macOS (via Homebrew):**
+     *(Alternatively, place `ffmpeg.exe` and `ffprobe.exe` directly inside the `müzik listesi kopyala` folder.)*
+   * **macOS (Homebrew):**
      ```bash
      brew install ffmpeg
      ```
@@ -50,10 +52,11 @@ A lightweight, self-hosted web interface built with Python that extracts tracks 
      ```
 
 4. **Run the application:**
+   Check the exact `.py` filename inside the folder if needed, then run it with Python:
    ```bash
    python app.py
    ```
-   *(Replace `app.py` with your actual `.py` filename if different.)*
+   *(Replace `app.py` with the actual `.py` filename inside `müzik listesi kopyala` if named differently.)*
 
    The web interface will automatically open in your browser. Paste one or more playlist URLs (one per line) and click **"Listeleri getir"**.
 
@@ -80,10 +83,12 @@ YouTube Music çalma listelerindeki şarkıları çıkaran, birden fazla listeyi
 
 ### 🚀 Kurulum ve Kullanım
 
-1. **Depoyu klonlayın:**
+1. **Depoyu klonlayın ve proje klasörüne girin:**
+   *(Git kurulu değilse sayfanın sağ üstündeki **Code > Download ZIP** seçeneğiyle indirip klasöre çıkartabilirsiniz.)*
    ```bash
    git clone [https://github.com/Atam1283/yt-music-converter.git](https://github.com/Atam1283/yt-music-converter.git)
    cd yt-music-converter
+   cd "müzik listesi kopyala"
    ```
 
 2. **Gerekli Python kütüphanelerini yükleyin:**
@@ -91,13 +96,13 @@ YouTube Music çalma listelerindeki şarkıları çıkaran, birden fazla listeyi
    pip install yt-dlp ytmusicapi
    ```
 
-3. **FFmpeg kurulumunu yapın:**
-   * **Windows (winget ile):**
+3. **FFmpeg kurulumunu yapın (yalnızca kendi işletim sisteminize ait komutu çalıştırın):**
+   * **Windows (CMD / PowerShell):**
      ```cmd
      winget install Gyan.FFmpeg
      ```
-     *(Alternatif olarak `ffmpeg.exe` ve `ffprobe.exe` dosyalarını doğrudan `.py` dosyasının bulunduğu klasöre atabilirsiniz.)*
-   * **macOS (Homebrew ile):**
+     *(Alternatif olarak `ffmpeg.exe` ve `ffprobe.exe` dosyalarını doğrudan `müzik listesi kopyala` klasörünün içine kopyalayabilirsiniz.)*
+   * **macOS (Homebrew):**
      ```bash
      brew install ffmpeg
      ```
@@ -110,7 +115,7 @@ YouTube Music çalma listelerindeki şarkıları çıkaran, birden fazla listeyi
    ```bash
    python app.py
    ```
-   *(Dosya adınız farklıysa `app.py` yerine kendi `.py` dosyanızın adını yazın.)*
+   *(Klasör içindeki `.py` dosyasının adı farklıysa `app.py` yerine kendi dosyanızın adını yazın.)*
 
    Arayüz varsayılan tarayıcınızda otomatik olarak açılacaktır. Sol taraftaki kutuya her satıra bir tane gelecek şekilde çalma listesi bağlantılarını yapıştırıp **"Listeleri getir"** butonuna tıklayın.
 
